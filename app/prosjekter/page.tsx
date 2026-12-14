@@ -63,7 +63,7 @@ export default function Prosjekter() {
           beskrivelse="Et lite fullstack-prosjekt der jeg har bygget en egen QR-kode-generator med en Flask-backend og en enkel frontend laget med HTML og CSS. Du limer inn en lenke, velger feilkorrigeringsnivå og får utlevert en QR-koden som kan også lastes ned som en PNG. Lenken er kodet direkte inn i mønsteret uten mellomledd, så den varer så lenge som siden eksisterer."
           teknologier={["Python", "Flask", "HTML/CSS", "JavaScript"]}
           githubUrl="https://github.com/AbdishakurAbdi1/qr-code-generator"
-          prosjektUrl="http://qrstudio.abdishakur.no"
+          prosjektUrl="https://qrstudio.abdishakur.no"
         />
       </SectionBlock>
     </PageLayout>
