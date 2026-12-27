@@ -16,7 +16,7 @@ const grupper: { navn: string; farge: PillFarge; teknologier: string[] }[] = [
   {
     navn: "Backend og databaser",
     farge: "lys",
-    teknologier: ["Spring Boot", "SQL"],
+    teknologier: ["Spring Boot", "SQL", "Docker"],
   },
   {
     navn: "Verktøy",
