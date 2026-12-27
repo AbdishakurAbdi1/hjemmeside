@@ -6,7 +6,7 @@ export default function OmMeg() {
       <h2 className="font-display text-2xl md:text-3xl font-semibold text-ink dark:text-ink-dark mb-4">
         Om meg
       </h2>
-      <p className="text-base text-ink/80 dark:text-ink-dark/80 leading-relaxed max-w-xl">
+      <p className="text-base text-ink/90 dark:text-ink-dark/90 leading-relaxed max-w-[65ch]">
         Jeg har fullført en bachelorgrad i informatikk ved UiB og tar nå en
         mastergrad i programvareutvikling. Jeg er en engasjert student som
         trives med å bidra aktivt til både det sosiale og faglige

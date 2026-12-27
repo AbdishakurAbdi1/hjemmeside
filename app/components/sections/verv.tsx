@@ -3,7 +3,7 @@ import SectionHeading from "../ui/section-heading";
 
 const vervListe = [
   {
-    tittel: "Hovedstyre - NestLeder",
+    tittel: "Hovedstyre - Nestleder",
     org: "echo - Linjeforeningen for informatikk · mar. 2026 - nåtid",
     beskrivelse:
       "Nestleder i hovedstyret til echo, som består av 14 studenter. Vi har et overordnet ansvar for organisasjonen, samt det sosiale miljøet og faglige studentsaker. Vi representerer rundt 900 informatikkstudenter og fungerer som bindeleddet mellom studentene, instituttet, fakultetet og næringslivet.",
