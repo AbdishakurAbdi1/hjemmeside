@@ -1,29 +1,45 @@
 import SectionBlock from "../ui/section-block";
 import SectionHeading from "../ui/section-heading";
-import SkillPill from "../ui/skill-pill";
+import SkillPill, { type PillFarge } from "../ui/skill-pill";
 
-const skillGroups = [
-  { level: "Sterk",         niva: 1 as const, skills: ["Java", "Python", "Git", "Kotlin"] },
-  { level: "Erfaren",       niva: 2 as const, skills: ["HTML/CSS", "Haskell"] },
-  { level: "Middels",       niva: 3 as const, skills: ["TypeScript", "React", "SQL", "JavaScript"] },
-  { level: "Grunnleggende", niva: 4 as const, skills: ["C", "C++", "SpringBoot"] },
+const grupper: { navn: string; farge: PillFarge; teknologier: string[] }[] = [
+  {
+    navn: "Programmeringsspråk",
+    farge: "terrakotta",
+    teknologier: ["Java", "Python", "Kotlin", "TypeScript", "JavaScript", "Haskell", "C", "C++"],
+  },
+  {
+    navn: "Frontend",
+    farge: "rosa",
+    teknologier: ["React", "Next.js", "HTML/CSS", "Tailwind CSS"],
+  },
+  {
+    navn: "Backend og databaser",
+    farge: "lys",
+    teknologier: ["Spring Boot", "SQL"],
+  },
+  {
+    navn: "Verktøy",
+    farge: "lys",
+    teknologier: ["Git", "Vercel"],
+  },
 ];
 
 export default function Ferdigheter() {
   return (
     <SectionBlock tone="sand">
-      <SectionHeading>Mine ferdigheter</SectionHeading>
-      <div className="flex flex-col gap-4">
-        {skillGroups.map(({ level, niva, skills }) => (
-          <div key={level} className="flex items-start gap-4">
-            <span className="text-sm font-semibold text-ink/70 dark:text-ink-dark/70 w-28 pt-2 shrink-0">
-              {level}
-            </span>
-            <div className="flex flex-wrap items-center gap-2">
-              {skills.map((skill) => (
-                <SkillPill key={skill} niva={niva}>{skill}</SkillPill>
+      <SectionHeading>Teknisk kompetanse</SectionHeading>
+      <div className="flex flex-col gap-6">
+        {grupper.map(({ navn, farge, teknologier }) => (
+          <div key={navn}>
+            <h3 className="mb-2.5 text-sm font-semibold text-ink/75 dark:text-ink-dark/75">{navn}</h3>
+            <ul className="flex flex-wrap gap-2">
+              {teknologier.map((t) => (
+                <li key={t}>
+                  <SkillPill farge={farge}>{t}</SkillPill>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         ))}
       </div>

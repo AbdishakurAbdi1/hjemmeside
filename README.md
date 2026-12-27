@@ -1,4 +1,4 @@
-# Abdishakur Abdi — Porteføljeside
+# Abdishakur Abdi - Porteføljeside
 
 Personlig porteføljeside for en informatikkstudent ved Universitetet i Bergen. Siden presenterer hvem jeg er, mine ferdigheter, verv og prosjekter.
 

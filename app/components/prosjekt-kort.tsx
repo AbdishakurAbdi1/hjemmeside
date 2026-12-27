@@ -34,7 +34,7 @@ export default function ProsjektKort({
       {/* Tekst: venstre på desktop, øverst på mobil */}
       <div>
         <p className="text-xs font-medium uppercase tracking-wide text-terracotta-text dark:text-terracotta-dark">
-          {String(nummer).padStart(2, "0")} — {etikett}
+          {String(nummer).padStart(2, "0")} - {etikett}
         </p>
         <h2 className="mt-3 font-display text-3xl md:text-4xl font-semibold tracking-tight text-ink dark:text-ink-dark">
           {tittel}

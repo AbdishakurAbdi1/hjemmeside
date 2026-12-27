@@ -3,7 +3,7 @@ import SectionHeading from "../ui/section-heading";
 
 const vervListe = [
   {
-    periode: "mars 2026 — nåtid",
+    periode: "mars 2026 - nåtid",
     tittel: "Nestleder i hovedstyret",
     org: "echo – Linjeforeningen for informatikk",
     beskrivelse: "Overordnet ansvar for organisasjonen, studentmiljøet og faglige studentsaker.",
@@ -17,13 +17,13 @@ const vervListe = [
     },
   },
   {
-    periode: "mars 2025 — mars 2026",
+    periode: "mars 2025 - mars 2026",
     tittel: "Leder i Hyggkom",
     org: "echo – Linjeforeningen for informatikk",
     beskrivelse: "Planlegging av arrangementer og tiltak for et inkluderende studentmiljø.",
   },
   {
-    periode: "aug. 2024 — mars 2025",
+    periode: "aug. 2024 - mars 2025",
     tittel: "Styremedlem og sosialansvarlig",
     org: "Hyggkom · echo",
   },

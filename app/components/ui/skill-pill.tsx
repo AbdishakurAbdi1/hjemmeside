@@ -1,21 +1,23 @@
-type Niva = 1 | 2 | 3 | 4;
+export type PillFarge = "terrakotta" | "rosa" | "lys";
 
-// Fire nivåer, fra sterkest (1) til svakest (4) størrelse og fargestyrke
-const nivaClasses: Record<Niva, string> = {
-  1: "px-4 py-2 text-base font-semibold bg-terracotta-text dark:bg-terracotta-dark text-cream dark:text-ink",
-  2: "px-3.5 py-1.5 text-sm font-medium bg-terracotta-tint dark:bg-terracotta-tint-dark text-terracotta-text dark:text-terracotta-dark border border-terracotta/30 dark:border-terracotta-dark/30",
-  3: "px-3 py-1.5 text-sm bg-white/60 dark:bg-black/20 text-ink dark:text-ink-dark border border-ink/10 dark:border-ink-dark/15",
-  4: "px-2.5 py-1 text-xs bg-white/50 dark:bg-black/25 text-ink/80 dark:text-ink-dark/80 border border-ink/25 dark:border-ink-dark/30",
+// Samme størrelse på alle merker, bare fargen skiller gruppene
+const fargeClasses: Record<PillFarge, string> = {
+  terrakotta:
+    "bg-terracotta-text dark:bg-terracotta-dark text-cream dark:text-ink border-transparent",
+  rosa: "bg-terracotta-tint dark:bg-terracotta-tint-dark text-terracotta-text dark:text-terracotta-dark border-terracotta/30 dark:border-terracotta-dark/30",
+  lys: "bg-white/60 dark:bg-black/20 text-ink dark:text-ink-dark border-ink/10 dark:border-ink-dark/15",
 };
 
 interface SkillPillProps {
-  niva: Niva;
+  farge: PillFarge;
   children: React.ReactNode;
 }
 
-export default function SkillPill({ niva, children }: SkillPillProps) {
+export default function SkillPill({ farge, children }: SkillPillProps) {
   return (
-    <span className={`inline-flex items-center rounded-full transition-opacity hover:opacity-80 ${nivaClasses[niva]}`}>
+    <span
+      className={`inline-flex items-center px-3.5 py-1.5 text-sm font-medium rounded-full border ${fargeClasses[farge]}`}
+    >
       {children}
     </span>
   );
