@@ -6,7 +6,7 @@ const teknologier = ["Tauri", "Rust", "TypeScript", "React"];
 
 export default function ForTiden() {
   return (
-    <SectionBlock tone="cream" className="pt-0 md:pt-0">
+    <SectionBlock tone="cream" className="pt-0">
       <SectionHeading>For tiden</SectionHeading>
       <p className="flex items-center gap-2 text-sm font-medium text-sage-text dark:text-sage">
         <span className="w-2 h-2 rounded-full bg-current" aria-hidden="true" />

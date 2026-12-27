@@ -21,7 +21,7 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   title: "Abdishakur Abdi",
-  description: "Datateknologistudent ved Universitetet i Bergen",
+  description: "Masterstudent i programvareutvikling ved Universitetet i Bergen",
 };
 
 export default function RootLayout({

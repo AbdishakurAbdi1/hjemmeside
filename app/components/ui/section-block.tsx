@@ -21,7 +21,7 @@ interface SectionBlockProps {
  */
 export default function SectionBlock({ tone, children, className = "" }: SectionBlockProps) {
   return (
-    <div className={`${toneClasses[tone]} px-8 sm:px-12 py-12 md:py-14 ${className}`}>
+    <div className={`${toneClasses[tone]} px-6 sm:px-12 py-12 ${className}`}>
       {children}
     </div>
   );

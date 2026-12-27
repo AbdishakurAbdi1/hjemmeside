@@ -2,7 +2,7 @@ import SectionBlock from "../ui/section-block";
 
 export default function OmMeg() {
   return (
-    <SectionBlock tone="cream" className="pt-0 md:pt-0">
+    <SectionBlock tone="cream" className="pt-0">
       <h2 className="font-display text-2xl md:text-3xl font-semibold text-ink dark:text-ink-dark mb-4">
         Om meg
       </h2>

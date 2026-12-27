@@ -5,7 +5,7 @@ const vervListe = [
   {
     periode: "mars 2026 - nåtid",
     tittel: "Nestleder i hovedstyret",
-    org: "echo – Linjeforeningen for informatikk",
+    org: "echo - Linjeforeningen for informatikk",
     beskrivelse: "Overordnet ansvar for organisasjonen, studentmiljøet og faglige studentsaker.",
     tall: [
       { verdi: "ca. 900", tekst: "Studenter representert" },
@@ -19,7 +19,7 @@ const vervListe = [
   {
     periode: "mars 2025 - mars 2026",
     tittel: "Leder i Hyggkom",
-    org: "echo – Linjeforeningen for informatikk",
+    org: "echo - Linjeforeningen for informatikk",
     beskrivelse: "Planlegging av arrangementer og tiltak for et inkluderende studentmiljø.",
   },
   {

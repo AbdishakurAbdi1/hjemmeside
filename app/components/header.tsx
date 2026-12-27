@@ -23,7 +23,7 @@ export default function Header() {
       <div className="max-w-5xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-2">
         <Link
           href="/"
-          className="font-display text-sm sm:text-base font-semibold text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors rounded-sm shrink-0 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-4"
+          className="font-display text-sm sm:text-base font-semibold text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 rounded-sm shrink-0 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-4"
         >
           Abdishakur Abdi
         </Link>
@@ -31,18 +31,18 @@ export default function Header() {
           {/* Skjult på mobil av plasshensyn: navnet til venstre går også til forsiden */}
           <NavLink href="/" className="hidden sm:block">Hjem</NavLink>
           <NavLink href="/prosjekter">Prosjekter</NavLink>
-          <a
-            href="mailto:abdishakurabdi12@hotmail.com"
+          <Link
+            href="/#kontakt"
             className="py-1 border-b-2 border-transparent text-sm font-medium whitespace-nowrap text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
           >
             Kontakt
-          </a>
+          </Link>
           <ThemeToggle />
           <a
             href="https://www.linkedin.com/in/abdishakur-abdi-3398b12aa/"
             target="_blank"
             rel="noopener noreferrer"
-            className="shrink-0 text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors rounded-sm focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
+            className="shrink-0 text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 rounded-sm focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
             aria-label="LinkedIn-profil"
           >
             <LinkedInIcon />

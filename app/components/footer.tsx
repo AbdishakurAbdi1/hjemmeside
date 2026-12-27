@@ -16,17 +16,22 @@ function GitHubIcon() {
 
 export default function Footer() {
   return (
-    <footer className="bg-stone-deep dark:bg-stone-deep-dark px-8 sm:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <span className="font-display text-base font-semibold text-ink dark:text-ink-dark">
-        Abdishakur Abdi
-      </span>
+    <footer className="bg-stone-deep dark:bg-stone-deep-dark px-6 sm:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div className="text-center sm:text-left">
+        <p className="font-display text-base font-semibold text-ink dark:text-ink-dark">
+          Abdishakur Abdi
+        </p>
+        <p className="mt-1 text-sm text-ink/75 dark:text-ink-dark/70">
+          Bygget med Next.js og TypeScript
+        </p>
+      </div>
       <div className="flex items-center gap-5">
         <a
           href="https://www.linkedin.com/in/abdishakur-abdi-3398b12aa/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
-          className="text-ink dark:text-ink-dark/90 hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors rounded-sm focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
+          className="text-ink dark:text-ink-dark/90 hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 rounded-sm focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
         >
           <LinkedInIcon />
         </a>
@@ -35,7 +40,7 @@ export default function Footer() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
-          className="text-ink dark:text-ink-dark/90 hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors rounded-sm focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
+          className="text-ink dark:text-ink-dark/90 hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 rounded-sm focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
         >
           <GitHubIcon />
         </a>
