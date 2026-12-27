@@ -3,8 +3,8 @@ import SectionHeading from "../ui/section-heading";
 
 const punkter = [
   {
-    tittel: "Samarbeid og ledelse",
-    tekst: "Erfaring fra studentorganisasjoner og styrearbeid.",
+    tittel: "Praktisk tilnærming",
+    tekst: "Lærer best ved å prøve, bygge og eksperimentere.",
   },
   {
     tittel: "Nysgjerrighet",

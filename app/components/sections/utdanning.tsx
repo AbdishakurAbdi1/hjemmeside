@@ -4,13 +4,13 @@ import SectionHeading from "../ui/section-heading";
 
 const utdanninger = [
   {
-    tittel: "Master i Programvareutvikling",
+    tittel: "Master i programvareutvikling",
     periode: "aug. 2026 - juni 2028",
     status: "Pågående",
     pagar: true,
   },
   {
-    tittel: "Bachelor i Informatikk: Datateknologi",
+    tittel: "Bachelor i informatikk: datateknologi",
     periode: "aug. 2023 - juni 2026",
     status: "Fullført",
     pagar: false,

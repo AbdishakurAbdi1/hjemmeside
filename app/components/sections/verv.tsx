@@ -20,12 +20,13 @@ const vervListe = [
     periode: "mars 2025 - mars 2026",
     tittel: "Leder i Hyggkom",
     org: "echo - Linjeforeningen for informatikk",
-    beskrivelse: "Planlegging av arrangementer og tiltak for et inkluderende studentmiljø.",
+    beskrivelse:
+      "Hyggkom er en undergruppe i echo som skaper et trivelig og inkluderende miljø på lesesalene og campus, med høytidsaktiviteter, sosiale arrangementer og andre trivselstiltak.",
   },
   {
     periode: "aug. 2024 - mars 2025",
-    tittel: "Styremedlem og sosialansvarlig",
-    org: "Hyggkom · echo",
+    tittel: "Styremedlem og sosialansvarlig i Hyggkom",
+    org: "echo - Linjeforeningen for informatikk",
   },
 ];
 

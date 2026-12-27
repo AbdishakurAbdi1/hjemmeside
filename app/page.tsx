@@ -10,7 +10,7 @@ import Kontakt from "./components/sections/kontakt";
 export default function Home() {
   return (
     <PageLayout>
-      <SectionBlock tone="cream">
+      <SectionBlock tone="cream" className="text-center">
         <h1 className="font-display text-5xl md:text-6xl font-semibold tracking-tight leading-tight text-ink dark:text-ink-dark">
           Hei, jeg er<br />Abdishakur Abdi
         </h1>

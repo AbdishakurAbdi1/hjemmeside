@@ -16,7 +16,7 @@ export default function ForTiden() {
         Min egen musikkspiller
       </h3>
       <p className="mt-2 text-base text-ink/90 dark:text-ink-dark/90 leading-relaxed max-w-[65ch]">
-        Jeg jobber for tiden med å utvikle en desktopapplikasjon for musikk.
+          Jeg jobber for tiden med å utvikle min egen musikkspiller for desktop.
       </p>
       <p className="mt-2 text-sm text-terracotta-text dark:text-terracotta-dark">
         {teknologier.join(" · ")}

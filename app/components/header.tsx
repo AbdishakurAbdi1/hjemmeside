@@ -1,4 +1,5 @@
 import Link from "next/link";
+import KontaktLenke from "./kontakt-lenke";
 import NavLink from "./nav-link";
 import ThemeToggle from "./theme-toggle";
 
@@ -31,12 +32,7 @@ export default function Header() {
           {/* Skjult på mobil av plasshensyn: navnet til venstre går også til forsiden */}
           <NavLink href="/" className="hidden sm:block">Hjem</NavLink>
           <NavLink href="/prosjekter">Prosjekter</NavLink>
-          <Link
-            href="/#kontakt"
-            className="py-1 border-b-2 border-transparent text-sm font-medium whitespace-nowrap text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
-          >
-            Kontakt
-          </Link>
+          <KontaktLenke />
           <ThemeToggle />
           <a
             href="https://www.linkedin.com/in/abdishakur-abdi-3398b12aa/"

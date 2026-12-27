@@ -22,7 +22,7 @@ Personlig porteføljeside for en masterstudent i programvareutvikling ved Univer
 
 ## Sider
 
-- **Forside:** For tiden, Teknisk kompetanse, Utdanning, Verv og erfaring, Hvordan jeg jobber og Kontakt
+- **Forside:** For tiden, Teknisk kompetanse, Utdanning, Frivillige verv, Hvordan jeg jobber og Kontakt
 - **Prosjekter:** QR Studio, BoxMove, Battleship og Tetris
 
 ## Filstruktur
@@ -34,12 +34,13 @@ app/
 │   │   ├── for-tiden.tsx
 │   │   ├── ferdigheter.tsx    # Teknisk kompetanse
 │   │   ├── utdanning.tsx
-│   │   ├── verv.tsx           # Verv og erfaring
+│   │   ├── verv.tsx           # Frivillige verv
 │   │   ├── egenskaper.tsx     # Hvordan jeg jobber
 │   │   └── kontakt.tsx
 │   ├── ui/                # Små byggeklosser (seksjon, overskrift, merke)
 │   ├── header.tsx
 │   ├── nav-link.tsx       # Menylenke med aktiv understrek
+│   ├── kontakt-lenke.tsx  # Menylenke som scroller til Kontakt
 │   ├── footer.tsx
 │   ├── page-layout.tsx    # Felles sideoppsett
 │   ├── particle-field.tsx
