@@ -32,7 +32,7 @@ const vervListe = [
 export default function Verv() {
   return (
     <SectionBlock tone="terracotta-tint">
-      <SectionHeading>Verv og erfaring</SectionHeading>
+      <SectionHeading>Frivillige verv</SectionHeading>
       <div className="flex flex-col gap-10 border-l-2 border-terracotta/30 dark:border-terracotta-dark/30 pl-6">
         {vervListe.map((v, i) => (
           <div key={v.tittel} className="relative">

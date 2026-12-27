@@ -1,6 +1,5 @@
 import PageLayout from "./components/page-layout";
 import SectionBlock from "./components/ui/section-block";
-import OmMeg from "./components/sections/om-meg";
 import ForTiden from "./components/sections/for-tiden";
 import Ferdigheter from "./components/sections/ferdigheter";
 import Utdanning from "./components/sections/utdanning";
@@ -19,7 +18,6 @@ export default function Home() {
           Masterstudent i programvareutvikling ved Universitetet i Bergen
         </p>
       </SectionBlock>
-      <OmMeg />
       <ForTiden />
       <Ferdigheter />
       <Utdanning />
