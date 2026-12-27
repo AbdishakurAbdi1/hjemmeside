@@ -1,4 +1,5 @@
 import Link from "next/link";
+import NavLink from "./nav-link";
 import ThemeToggle from "./theme-toggle";
 
 function LinkedInIcon() {
@@ -26,20 +27,17 @@ export default function Header() {
         >
           Abdishakur Abdi
         </Link>
-        <nav className="flex items-center gap-1.5 sm:gap-3">
-          <ThemeToggle />
-          <Link
-            href="/prosjekter"
-            className="px-2.5 sm:px-4 py-1.5 bg-terracotta-text dark:bg-terracotta-dark text-cream dark:text-ink text-xs sm:text-sm font-medium rounded-full whitespace-nowrap hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
-          >
-            Prosjekter
-          </Link>
+        <nav className="flex items-center gap-2 min-[360px]:gap-4 sm:gap-6">
+          {/* Skjult på mobil av plasshensyn: navnet til venstre går også til forsiden */}
+          <NavLink href="/" className="hidden sm:block">Hjem</NavLink>
+          <NavLink href="/prosjekter">Prosjekter</NavLink>
           <a
             href="mailto:abdishakurabdi12@hotmail.com"
-            className="px-2.5 sm:px-4 py-1.5 bg-terracotta-text dark:bg-terracotta-dark text-cream dark:text-ink text-xs sm:text-sm font-medium rounded-full whitespace-nowrap hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
+            className="py-1 border-b-2 border-transparent text-sm font-medium whitespace-nowrap text-ink dark:text-ink-dark hover:text-terracotta-text dark:hover:text-terracotta-dark transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-terracotta focus-visible:outline-offset-2"
           >
             Kontakt
           </a>
+          <ThemeToggle />
           <a
             href="https://www.linkedin.com/in/abdishakur-abdi-3398b12aa/"
             target="_blank"

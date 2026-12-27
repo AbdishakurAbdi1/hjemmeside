@@ -1,7 +1,9 @@
 import PageLayout from "./components/page-layout";
 import SectionBlock from "./components/ui/section-block";
 import OmMeg from "./components/sections/om-meg";
+import ForTiden from "./components/sections/for-tiden";
 import Ferdigheter from "./components/sections/ferdigheter";
+import Utdanning from "./components/sections/utdanning";
 import Verv from "./components/sections/verv";
 import Egenskaper from "./components/sections/egenskaper";
 import DenneNettsiden from "./components/sections/denne-nettsiden";
@@ -18,7 +20,9 @@ export default function Home() {
         </p>
       </SectionBlock>
       <OmMeg />
+      <ForTiden />
       <Ferdigheter />
+      <Utdanning />
       <Verv />
       <Egenskaper />
       <DenneNettsiden />

@@ -6,13 +6,13 @@ export default function Prosjekter() {
   return (
     <PageLayout>
       <SectionBlock tone="cream">
-        <h1 className="font-display text-5xl md:text-6xl font-semibold tracking-tight leading-tight mb-4 text-ink dark:text-ink-dark text-center">
+        <h1 className="font-display text-5xl md:text-6xl font-semibold tracking-tight leading-tight mb-4 text-ink dark:text-ink-dark">
           Prosjekter
         </h1>
-        <p className="text-base font-semibold text-ink/70 dark:text-ink-dark/70 text-center mb-1">
+        <p className="text-base font-semibold text-ink/70 dark:text-ink-dark/70 mb-1">
           Under finner du mine prosjekter.
         </p>
-        <p className="text-sm text-ink/70 dark:text-ink-dark/70 text-center mb-12">
+        <p className="text-sm text-ink/70 dark:text-ink-dark/70 mb-12">
           For tiden jobber jeg med en egen musikk-spiller desktop app med Tauri,
           Rust, TypeScript og React. Flere prosjekter kommer etterhvert.
         </p>
@@ -20,6 +20,7 @@ export default function Prosjekter() {
         <ProsjektKort
           nummer={1}
           tittel="QR Studio"
+          etikett="Eget prosjekt"
           bilder={["/prosjektBilder/QRStudio1.png", "/prosjektBilder/QRStudio2.png"]}
           visGalleri
           beskrivelse="Et lite fullstack-prosjekt der jeg har bygget en egen QR-kode-generator med en Flask-backend og en enkel frontend laget med HTML og CSS. Du limer inn en lenke, velger feilkorrigeringsnivå og får utlevert en QR-kode som også kan lastes ned som en PNG. Lenken er kodet direkte inn i mønsteret uten mellomledd, så den varer så lenge som siden eksisterer."
@@ -30,6 +31,7 @@ export default function Prosjekter() {
         <ProsjektKort
           nummer={2}
           tittel="BoxMove"
+          etikett="Gruppeprosjekt"
           bilder={[
             "/prosjektBilder/BoxMove_homepage.png",
             "/prosjektBilder/BoxMove_game1.png",
@@ -43,6 +45,7 @@ export default function Prosjekter() {
         <ProsjektKort
           nummer={3}
           tittel="Battleship"
+          etikett="Studieprosjekt"
           bilder={[
             "/prosjektBilder/batteshipHomePage.png",
             "/prosjektBilder/battleshipHotToPlay.png",
@@ -57,6 +60,7 @@ export default function Prosjekter() {
         <ProsjektKort
           nummer={4}
           tittel="Tetris"
+          etikett="Studieprosjekt"
           bilder={[
             "/prosjektBilder/tetris-spill.png",
             "/prosjektBilder/tetris-gameover.png",
