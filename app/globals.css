@@ -35,6 +35,11 @@
   --color-terracotta: #c1694b;
   --color-terracotta-dark: #e08b67;
   --color-terracotta-text: #9c4a2c;
+
+  /* Partikler i bakgrunnen (varigheten på fallet settes per partikkel) */
+  --animate-particle-fall: particle-fall 15s linear infinite;
+  --animate-particle-spin: particle-spin 14s linear infinite;
+  --animate-particle-sway: particle-sway 3s ease-in-out infinite alternate;
 }
 
 body {
@@ -49,4 +54,13 @@ body {
   75%  { transform: translateY(75vh) translateX(10px); }
   92%  { opacity: 0.65; }
   100% { transform: translateY(100vh) translateX(0px);   opacity: 0; }
+}
+
+@keyframes particle-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes particle-sway {
+  from { transform: translateX(-12px) rotate(-8deg); }
+  to   { transform: translateX(12px) rotate(8deg); }
 }

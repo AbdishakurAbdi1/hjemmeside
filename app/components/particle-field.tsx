@@ -1,3 +1,9 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+import { getSeason, type Season } from "../lib/season";
+import { seasonShapes } from "./particle-shapes";
+
 const particles: Array<{ left?: string; right?: string; dur: number; delay: number }> = [
   // Left side margin
   { left: "2%",  dur: 14, delay: -3  },
@@ -24,24 +30,42 @@ const particles: Array<{ left?: string; right?: string; dur: number; delay: numb
   { left: "60%", dur: 14, delay: -10 },
 ];
 
+// Sesongen leses én gang per sidevisning, så det er ingenting å lytte på
+const subscribe = () => () => {};
+
+function getCurrentSeason(): Season {
+  // Forhåndsvisning under utvikling, f.eks. /?season=halloween
+  if (process.env.NODE_ENV === "development") {
+    const preview = new URLSearchParams(window.location.search).get("season");
+    if (preview && Object.hasOwn(seasonShapes, preview)) return preview as Season;
+  }
+  return getSeason(new Date());
+}
+
 export default function ParticleField() {
+  // Siden bygges statisk, så datoen må leses i nettleseren. På serveren er sesongen ukjent (null).
+  const season = useSyncExternalStore(subscribe, getCurrentSeason, () => null);
+  if (!season) return null;
+
+  const shapes = seasonShapes[season];
+
   return (
-    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden hidden lg:block">
-      {particles.map((p, i) => (
-        <div
-          key={i}
-          className="absolute top-0 w-2 h-2 rounded-full motion-reduce:hidden bg-terracotta/30 dark:bg-terracotta-dark/20"
-          style={{
-            left: p.left,
-            right: p.right,
-            animationName: "particle-fall",
-            animationDuration: `${p.dur}s`,
-            animationDelay: `${p.delay}s`,
-            animationTimingFunction: "linear",
-            animationIterationCount: "infinite",
-          }}
-        />
-      ))}
+    <div
+      aria-hidden="true"
+      className="fixed inset-0 z-0 pointer-events-none overflow-hidden hidden lg:block motion-reduce:hidden"
+    >
+      {particles.map(({ left, right, dur, delay }, i) => {
+        const Shape = shapes[i % shapes.length];
+        return (
+          <div
+            key={i}
+            className="absolute top-0 animate-particle-fall"
+            style={{ left, right, animationDuration: `${dur}s`, animationDelay: `${delay}s` }}
+          >
+            <Shape />
+          </div>
+        );
+      })}
     </div>
   );
 }
