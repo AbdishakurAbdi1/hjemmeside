@@ -1,4 +1,4 @@
-export type Season = "christmas" | "halloween" | "easter" | "may17" | "summer" | "default";
+export type Season = "winter" | "christmas" | "halloween" | "easter" | "may17" | "summer" | "default";
 
 /** Første påskedag i den gregorianske kalenderen (Meeus/Jones/Butcher-algoritmen). */
 export function getEasterSunday(year: number): Date {
@@ -34,8 +34,10 @@ export function getSeason(date: Date): Season {
   const month = date.getMonth() + 1;
   const day = date.getDate();
 
-  // 15. november til og med 6. januar
-  if ((month === 11 && day >= 15) || month === 12 || (month === 1 && day <= 6)) return "christmas";
+  // 20. til og med 30. desember, må sjekkes før vinter
+  if (month === 12 && day >= 20 && day <= 30) return "christmas";
+  // 1. november til og med 1. februar
+  if (month >= 11 || month === 1 || (month === 2 && day === 1)) return "winter";
   if (month === 10) return "halloween";
   if (month === 5 && day <= 17) return "may17";
   // 1. juni til og med 1. august

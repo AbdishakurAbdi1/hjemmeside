@@ -24,6 +24,50 @@ function Snowflake() {
   );
 }
 
+function Santa() {
+  return (
+    <svg viewBox="0 0 24 24" className="w-8 h-8 animate-particle-sway">
+      {/* Skjegg, ansikt, lue, luekant og dusk */}
+      <path
+        d="M5 12.5h14c0 5.5-3 9.5-7 9.5s-7-4-7-9.5Z"
+        className="fill-white stroke-ink/40 dark:fill-ink-dark dark:stroke-none"
+        strokeWidth="0.75"
+      />
+      <path d="M7 11h10v2.5a5 3.5 0 0 1-10 0Z" fill="#f0c3a0" />
+      <path d="M5.5 10C6 5 9 2 13 2c3.5 0 6 2 7 6l-2 2Z" fill="#c0392b" />
+      <g className="fill-white stroke-ink/40 dark:fill-ink-dark dark:stroke-none" strokeWidth="0.75">
+        <rect x="4" y="8.75" width="16" height="3" rx="1.5" />
+        <circle cx="20.3" cy="7.5" r="1.9" />
+      </g>
+      <g fill="#2b2320">
+        <circle cx="9.8" cy="13.4" r="0.8" />
+        <circle cx="14.2" cy="13.4" r="0.8" />
+      </g>
+      <circle cx="12" cy="15" r="1.1" fill="#d9705f" />
+    </svg>
+  );
+}
+
+function Gift({ box, ribbon }: { box: string; ribbon: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className="w-7 h-7 animate-particle-sway">
+      <path d="M4 11h16v10H4ZM3 7.5h18V11H3Z" fill={box} />
+      <path d="M10.5 7.5h3V21h-3Z" fill={ribbon} />
+      {/* Sløyfe */}
+      <path
+        d="M12 7.5C8 7.5 6 5.5 7.2 3.7S11 3.5 12 7.5c1-4 3.6-5.6 4.8-3.8S16 7.5 12 7.5Z"
+        fill="none"
+        stroke={ribbon}
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+const RedGift = () => <Gift box="#c0392b" ribbon="#e9b949" />;
+const GreenGift = () => <Gift box="#4a7c59" ribbon="#d9604f" />;
+
 function Ghost() {
   return (
     <svg viewBox="0 0 24 24" className="w-7 h-7 animate-particle-sway">
@@ -103,7 +147,8 @@ function Sun() {
 
 /** Figurene som faller i hver sesong. Partiklene veksler mellom dem i rekkefølge. */
 export const seasonShapes: Record<Season, ComponentType[]> = {
-  christmas: [Snowflake],
+  winter: [Snowflake],
+  christmas: [Santa, RedGift, Santa, GreenGift],
   halloween: [Ghost],
   easter: [TerracottaEgg, SageEgg, Bunny],
   may17: [NorwegianFlag],
